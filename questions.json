@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "type": "multiple_choice",
+    "question": "Qual fator intrínseco é considerado o mais importante para determinar quais microrganismos podem crescer em um alimento, sendo que a maioria prefere pH próximo da neutralidade (6,5–7,5)?",
+    "options": {
+      "a": "Atividade de Água (Aw)",
+      "b": "Temperatura",
+      "c": "Potencial de óxido-redução (Eh)",
+      "d": "pH"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 2,
+    "type": "multiple_choice",
+    "question": "Qual fator extrínseco influencia diretamente a taxa de multiplicação de microrganismos nos alimentos?",
+    "options": {
+      "a": "pH",
+      "b": "Temperatura de armazenamento",
+      "c": "Composição química",
+      "d": "Atividade de água"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 3,
+    "type": "multiple_choice",
+    "question": "Carnes PSE (pálidas, flácidas e exsudativas) são causadas por:",
+    "options": {
+      "a": "Estresse prolongado antes do abate",
+      "b": "Estresse agudo e queda rápida do pH em temperatura alta",
+      "c": "Infecção bacteriana no músculo",
+      "d": "Falta de glicogênio muscular"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Carne DFD (escura, firme e seca) é causada por:",
+    "options": {
+      "a": "Estresse agudo",
+      "b": "Estresse crônico e falta de glicogênio",
+      "c": "Queda rápida de pH",
+      "d": "Congelamento precoce"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "O que marca o início da conversão de músculo em carne?",
+    "options": {
+      "a": "Rigor mortis",
+      "b": "Interrupção do fluxo sanguíneo (sangria)",
+      "c": "Resfriamento da carcaça",
+      "d": "Maturação"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Durante o rigor mortis ocorre:",
+    "options": {
+      "a": "Produção de ácido lático",
+      "b": "Formação de actomiosina pela falta de ATP",
+      "c": "Elevação do pH",
+      "d": "Quebra total das proteínas"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Quais enzimas são responsáveis pelo amaciamento da carne durante a maturação?",
+    "options": {
+      "a": "Amilases",
+      "b": "Lipases",
+      "c": "Calpaínas e catepsinas",
+      "d": "Colagenases"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 8,
+    "type": "multiple_choice",
+    "question": "Qual a sequência correta do processo post mortem?",
+    "options": {
+      "a": "Maturação → Rigor → Sangria",
+      "b": "Sangria → Maturação → Rigor",
+      "c": "Sangria → Rigor mortis → Maturação",
+      "d": "Rigor → Sangria → Maturação"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 9,
+    "type": "multiple_choice",
+    "question": "Qual a principal função do abate humanitário?",
+    "options": {
+      "a": "Aumentar o rendimento da carcaça",
+      "b": "Reduzir o sofrimento e o estresse do animal",
+      "c": "Diminuir o tempo de abate",
+      "d": "Facilitar a sangria"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 10,
+    "type": "multiple_choice",
+    "question": "O uso do atordoamento antes da sangria é obrigatório porque:",
+    "options": {
+      "a": "Acelera o rigor mortis",
+      "b": "Garante o bem-estar e evita sofrimento",
+      "c": "Aumenta o peso da carcaça",
+      "d": "Evita a perda de sangue"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 11,
+    "type": "multiple_choice",
+    "question": "O método mais comum de insensibilização em bovinos é:",
+    "options": {
+      "a": "Choque elétrico direto",
+      "b": "Pistola de dardo cativo (percussiva)",
+      "c": "Gás CO₂",
+      "d": "Martelo manual"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 12,
+    "type": "multiple_choice",
+    "question": "Durante o transporte dos animais, o que pode causar carne PSE ou DFD?",
+    "options": {
+      "a": "Temperatura da água",
+      "b": "Estresse térmico e manejo inadequado",
+      "c": "Uso de calmantes",
+      "d": "Ruído ambiente baixo"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 13,
+    "type": "multiple_choice",
+    "question": "A atividade de água (Aw) mede:",
+    "options": {
+      "a": "Quantidade total de água",
+      "b": "Água livre disponível para microrganismos",
+      "c": "Umidade relativa do ar",
+      "d": "Ácidos orgânicos presentes"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 14,
+    "type": "multiple_choice",
+    "question": "Por que a carne estraga mais rápido que o ovo?",
+    "options": {
+      "a": "Maior teor de lipídios",
+      "b": "Maior atividade de água e pH favorável",
+      "c": "Menor teor de proteínas",
+      "d": "Casca mais fina"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 15,
+    "type": "multiple_choice",
+    "question": "O pH final ideal da carne após 24h é em torno de:",
+    "options": {
+      "a": "4,0",
+      "b": "5,0",
+      "c": "5,5",
+      "d": "6,5"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 16,
+    "type": "multiple_choice",
+    "question": "Quando o pH da carne cai rápido enquanto a temperatura ainda é alta, ocorre:",
+    "options": {
+      "a": "Carne PSE",
+      "b": "Carne DFD",
+      "c": "Putrefação",
+      "d": "Contaminação cruzada"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 17,
+    "type": "multiple_choice",
+    "question": "Quando o pH da carne se mantém alto (6,0–6,5) após 24h, ocorre:",
+    "options": {
+      "a": "Carne DFD",
+      "b": "Carne PSE",
+      "c": "Carne resfriada",
+      "d": "Carne maturada"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Qual tipo de carne apresenta maior risco de contaminação?",
+    "options": {
+      "a": "PSE",
+      "b": "DFD",
+      "c": "Normal",
+      "d": "Congelada"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Qual é o principal objetivo da maturação da carne?",
+    "options": {
+      "a": "Aumentar peso",
+      "b": "Melhorar sabor e maciez",
+      "c": "Evitar rancificação",
+      "d": "Acelerar rigor"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "O que causa a cor avermelhada típica da carne fresca?",
+    "options": {
+      "a": "Hemoglobina",
+      "b": "Mioglobina",
+      "c": "Ferro heme livre",
+      "d": "Hemocianina"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Durante o armazenamento refrigerado, o crescimento microbiano é:",
+    "options": {
+      "a": "Acelerado",
+      "b": "Retardado",
+      "c": "Inalterado",
+      "d": "Eliminado"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "O congelamento conserva o alimento porque:",
+    "options": {
+      "a": "Mata todas as bactérias",
+      "b": "Interrompe o metabolismo microbiano pela ausência de água livre",
+      "c": "Aumenta a Aw",
+      "d": "Aumenta o pH"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Fatores intrínsecos dos alimentos incluem:",
+    "options": {
+      "a": "pH, Aw, composição química e Eh",
+      "b": "Temperatura e umidade ambiente",
+      "c": "Embalagem e ventilação",
+      "d": "Luz e atmosfera"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 24,
+    "type": "multiple_choice",
+    "question": "Fatores extrínsecos dos alimentos incluem:",
+    "options": {
+      "a": "pH e Aw",
+      "b": "Temperatura, umidade e atmosfera de armazenamento",
+      "c": "Composição do alimento",
+      "d": "Presença de enzimas"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 25,
+    "type": "multiple_choice",
+    "question": "O abate humanitário tem como base legal no Brasil:",
+    "options": {
+      "a": "Lei de Defesa do Consumidor",
+      "b": "RIISPOA (Decreto 9.013/2017)",
+      "c": "Código Civil",
+      "d": "Código de Trânsito"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 26,
+    "type": "multiple_choice",
+    "question": "No abate humanitário, o animal deve estar:",
+    "options": {
+      "a": "Deitado e contido manualmente",
+      "b": "Contido de forma calma, sem dor e sem medo",
+      "c": "Submetido a choque antes do box",
+      "d": "Em jejum absoluto de 48h"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 27,
+    "type": "multiple_choice",
+    "question": "O período de jejum pré-abate serve para:",
+    "options": {
+      "a": "Diminuir o peso",
+      "b": "Evitar contaminação intestinal e facilitar evisceração",
+      "c": "Melhorar o sabor",
+      "d": "Evitar o rigor mortis"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 28,
+    "type": "multiple_choice",
+    "question": "Uma boa prática para evitar carne PSE é:",
+    "options": {
+      "a": "Abater logo após transporte estressante",
+      "b": "Garantir descanso e manejo calmo antes do abate",
+      "c": "Manter animais amontoados",
+      "d": "Resfriar a carcaça lentamente"
+    },
+    "correct_answer": "b"
+  }
+]
